@@ -1,1 +1,1 @@
-# TechMaverickHub.github.io-
+# TechMaverickHub.github.io
